@@ -1,0 +1,704 @@
+{
+  "airline_comparison": [
+    {
+      "airline": "Turkish Airlines",
+      "airline_code": "TK",
+      "mean_price": 2636.923493150685,
+      "median_price": 2487.95,
+      "std_price": 778.7386613920044,
+      "min_price": 1500.0,
+      "max_price": 6175.74,
+      "count": 584,
+      "avg_duration": 19.714041095890412,
+      "pct_direct": 0.0
+    },
+    {
+      "airline": "Etihad Airways",
+      "airline_code": "EY",
+      "mean_price": 2820.069039370079,
+      "median_price": 2686.94,
+      "std_price": 795.4675941305541,
+      "min_price": 1500.0,
+      "max_price": 5311.79,
+      "count": 635,
+      "avg_duration": 20.023779527559057,
+      "pct_direct": 0.0
+    },
+    {
+      "airline": "Emirates",
+      "airline_code": "EK",
+      "mean_price": 2911.0570015948965,
+      "median_price": 2790.76,
+      "std_price": 842.5974965217196,
+      "min_price": 1500.0,
+      "max_price": 5757.08,
+      "count": 627,
+      "avg_duration": 20.157894736842106,
+      "pct_direct": 0.0
+    },
+    {
+      "airline": "Qatar Airways",
+      "airline_code": "QR",
+      "mean_price": 2916.5895932203393,
+      "median_price": 2793.16,
+      "std_price": 801.4303959898652,
+      "min_price": 1500.0,
+      "max_price": 5452.92,
+      "count": 590,
+      "avg_duration": 19.868474576271186,
+      "pct_direct": 0.0
+    },
+    {
+      "airline": "Finnair",
+      "airline_code": "AY",
+      "mean_price": 3100.9970973451327,
+      "median_price": 2943.15,
+      "std_price": 925.7208536836314,
+      "min_price": 1500.0,
+      "max_price": 6263.46,
+      "count": 565,
+      "avg_duration": 19.959469026548675,
+      "pct_direct": 0.0
+    },
+    {
+      "airline": "Singapore Airlines",
+      "airline_code": "SQ",
+      "mean_price": 3125.8098961937717,
+      "median_price": 3027.105,
+      "std_price": 857.4014318905473,
+      "min_price": 1500.0,
+      "max_price": 5671.86,
+      "count": 578,
+      "avg_duration": 19.966782006920415,
+      "pct_direct": 0.0
+    },
+    {
+      "airline": "KLM",
+      "airline_code": "KL",
+      "mean_price": 3258.835760683761,
+      "median_price": 3125.02,
+      "std_price": 914.3327545336887,
+      "min_price": 1533.97,
+      "max_price": 6300.8,
+      "count": 585,
+      "avg_duration": 20.00974358974359,
+      "pct_direct": 0.0
+    },
+    {
+      "airline": "Air France",
+      "airline_code": "AF",
+      "mean_price": 3290.418737201365,
+      "median_price": 3113.835,
+      "std_price": 940.4344964887746,
+      "min_price": 1522.65,
+      "max_price": 7492.9,
+      "count": 586,
+      "avg_duration": 19.725767918088735,
+      "pct_direct": 0.0
+    },
+    {
+      "airline": "Cathay Pacific",
+      "airline_code": "CX",
+      "mean_price": 3388.981572438163,
+      "median_price": 3311.915,
+      "std_price": 897.7913582409966,
+      "min_price": 1500.0,
+      "max_price": 6577.2,
+      "count": 566,
+      "avg_duration": 20.16042402826855,
+      "pct_direct": 0.0
+    },
+    {
+      "airline": "Lufthansa",
+      "airline_code": "LH",
+      "mean_price": 3389.0199,
+      "median_price": 3268.6549999999997,
+      "std_price": 984.9535916342008,
+      "min_price": 1526.1,
+      "max_price": 7550.23,
+      "count": 600,
+      "avg_duration": 20.023166666666665,
+      "pct_direct": 0.0
+    },
+    {
+      "airline": "Swiss International",
+      "airline_code": "LX",
+      "mean_price": 3468.25149825784,
+      "median_price": 3331.71,
+      "std_price": 953.7136591099919,
+      "min_price": 1718.11,
+      "max_price": 6681.64,
+      "count": 574,
+      "avg_duration": 19.75766550522648,
+      "pct_direct": 0.0
+    },
+    {
+      "airline": "China Southern",
+      "airline_code": "CZ",
+      "mean_price": 5142.505176470589,
+      "median_price": 4982.530000000001,
+      "std_price": 1334.2035455674222,
+      "min_price": 2065.63,
+      "max_price": 8517.17,
+      "count": 680,
+      "avg_duration": 11.503529411764706,
+      "pct_direct": 100.0
+    },
+    {
+      "airline": "China Eastern",
+      "airline_code": "MU",
+      "mean_price": 5214.638333333333,
+      "median_price": 5011.8,
+      "std_price": 1334.1941939683295,
+      "min_price": 2250.12,
+      "max_price": 8517.37,
+      "count": 696,
+      "avg_duration": 11.520114942528735,
+      "pct_direct": 100.0
+    },
+    {
+      "airline": "Air China",
+      "airline_code": "CA",
+      "mean_price": 5405.664798807749,
+      "median_price": 5263.98,
+      "std_price": 1373.2582787964218,
+      "min_price": 2171.67,
+      "max_price": 8508.72,
+      "count": 671,
+      "avg_duration": 11.485096870342772,
+      "pct_direct": 100.0
+    },
+    {
+      "airline": "Virgin Atlantic",
+      "airline_code": "VS",
+      "mean_price": 6135.0238800705465,
+      "median_price": 6086.6,
+      "std_price": 1302.754021971805,
+      "min_price": 2869.65,
+      "max_price": 8552.04,
+      "count": 567,
+      "avg_duration": 11.496296296296295,
+      "pct_direct": 100.0
+    },
+    {
+      "airline": "British Airways",
+      "airline_code": "BA",
+      "mean_price": 6327.039901185771,
+      "median_price": 6400.139999999999,
+      "std_price": 1249.6313209934012,
+      "min_price": 3276.75,
+      "max_price": 8540.57,
+      "count": 506,
+      "avg_duration": 11.497233201581029,
+      "pct_direct": 100.0
+    }
+  ],
+  "departure_time": [
+    {
+      "time_of_day": "Afternoon (12-18)",
+      "mean_price": 4237.381343406593,
+      "median_price": 3860.92,
+      "count": 3640
+    },
+    {
+      "time_of_day": "Evening (18-24)",
+      "mean_price": 3991.589064615385,
+      "median_price": 3633.36,
+      "count": 1625
+    },
+    {
+      "time_of_day": "Morning (06-12)",
+      "mean_price": 3821.2677440273037,
+      "median_price": 3444.245,
+      "count": 2930
+    },
+    {
+      "time_of_day": "Red-eye (00-06)",
+      "mean_price": 3207.974706713781,
+      "median_price": 2799.48,
+      "count": 1415
+    }
+  ],
+  "departure_time_hourly": [
+    {
+      "departure_hour": 0,
+      "mean_price": 3210.496988416988,
+      "count": 259
+    },
+    {
+      "departure_hour": 1,
+      "mean_price": 3337.7726639344264,
+      "count": 244
+    },
+    {
+      "departure_hour": 2,
+      "mean_price": 3108.367963800905,
+      "count": 221
+    },
+    {
+      "departure_hour": 3,
+      "mean_price": 3140.8789427312777,
+      "count": 227
+    },
+    {
+      "departure_hour": 4,
+      "mean_price": 3156.4680701754387,
+      "count": 228
+    },
+    {
+      "departure_hour": 5,
+      "mean_price": 3278.5822033898307,
+      "count": 236
+    },
+    {
+      "departure_hour": 6,
+      "mean_price": 3523.84035971223,
+      "count": 417
+    },
+    {
+      "departure_hour": 7,
+      "mean_price": 3560.6821750000004,
+      "count": 400
+    },
+    {
+      "departure_hour": 8,
+      "mean_price": 3486.9768202764976,
+      "count": 434
+    },
+    {
+      "departure_hour": 9,
+      "mean_price": 4068.6858347676425,
+      "count": 581
+    },
+    {
+      "departure_hour": 10,
+      "mean_price": 3931.8255639097742,
+      "count": 532
+    },
+    {
+      "departure_hour": 11,
+      "mean_price": 4122.993957597173,
+      "count": 566
+    },
+    {
+      "departure_hour": 12,
+      "mean_price": 4324.019491778774,
+      "count": 669
+    },
+    {
+      "departure_hour": 13,
+      "mean_price": 4297.424229559749,
+      "count": 636
+    },
+    {
+      "departure_hour": 14,
+      "mean_price": 4341.272972181552,
+      "count": 683
+    },
+    {
+      "departure_hour": 15,
+      "mean_price": 4132.020114285714,
+      "count": 525
+    },
+    {
+      "departure_hour": 16,
+      "mean_price": 4163.246021699819,
+      "count": 553
+    },
+    {
+      "departure_hour": 17,
+      "mean_price": 4114.0456271777,
+      "count": 574
+    },
+    {
+      "departure_hour": 18,
+      "mean_price": 4122.727970149254,
+      "count": 335
+    },
+    {
+      "departure_hour": 19,
+      "mean_price": 3884.533194029851,
+      "count": 335
+    },
+    {
+      "departure_hour": 20,
+      "mean_price": 4100.543614457832,
+      "count": 332
+    },
+    {
+      "departure_hour": 21,
+      "mean_price": 4160.00702247191,
+      "count": 356
+    },
+    {
+      "departure_hour": 22,
+      "mean_price": 3682.9508823529413,
+      "count": 136
+    },
+    {
+      "departure_hour": 23,
+      "mean_price": 3516.6064122137404,
+      "count": 131
+    }
+  ],
+  "booking_window": [
+    {
+      "booking_window": "0-3 days",
+      "mean_price": 4670.087083333334,
+      "median_price": 4295.465,
+      "std_price": 1436.1990656183157,
+      "count": 72
+    },
+    {
+      "booking_window": "4-7 days",
+      "mean_price": 4623.494479166667,
+      "median_price": 4272.65,
+      "std_price": 1596.4154523654881,
+      "count": 96
+    },
+    {
+      "booking_window": "1-2 weeks",
+      "mean_price": 4458.065816326531,
+      "median_price": 4061.9700000000003,
+      "std_price": 1643.820278602396,
+      "count": 196
+    },
+    {
+      "booking_window": "2-4 weeks",
+      "mean_price": 3848.3568577981655,
+      "median_price": 3483.245,
+      "std_price": 1507.084654471028,
+      "count": 436
+    },
+    {
+      "booking_window": "1-2 months",
+      "mean_price": 3361.100417177914,
+      "median_price": 2990.98,
+      "std_price": 1466.5041892266236,
+      "count": 815
+    },
+    {
+      "booking_window": "2-3 months",
+      "mean_price": 3548.1198034398035,
+      "median_price": 3096.5299999999997,
+      "std_price": 1533.6656275976516,
+      "count": 814
+    },
+    {
+      "booking_window": "3+ months",
+      "mean_price": 3994.8149881632085,
+      "median_price": 3619.92,
+      "std_price": 1600.9640111545345,
+      "count": 7181
+    }
+  ],
+  "direct_vs_connecting": [
+    {
+      "is_direct": false,
+      "direction": "CHN->UK",
+      "mean_price": 3177.38,
+      "median_price": 3050.42,
+      "std_price": 932.92,
+      "mean_duration": 19.93,
+      "count": 3360
+    },
+    {
+      "is_direct": false,
+      "direction": "UK->CHN",
+      "mean_price": 3046.8,
+      "median_price": 2903.28,
+      "std_price": 898.26,
+      "mean_duration": 19.96,
+      "count": 3130
+    },
+    {
+      "is_direct": true,
+      "direction": "CHN->UK",
+      "mean_price": 5648.28,
+      "median_price": 5644.26,
+      "std_price": 1406.09,
+      "mean_duration": 11.51,
+      "count": 1624
+    },
+    {
+      "is_direct": true,
+      "direction": "UK->CHN",
+      "mean_price": 5521.88,
+      "median_price": 5386.03,
+      "std_price": 1401.77,
+      "mean_duration": 11.49,
+      "count": 1496
+    }
+  ],
+  "monthly_trends": [
+    {
+      "departure_month_num": 1,
+      "departure_month": "January",
+      "mean_price": 3701.62,
+      "median_price": 3467.27,
+      "count": 780
+    },
+    {
+      "departure_month_num": 2,
+      "departure_month": "February",
+      "mean_price": 3934.13,
+      "median_price": 3734.7,
+      "count": 744
+    },
+    {
+      "departure_month_num": 3,
+      "departure_month": "March",
+      "mean_price": 3362.97,
+      "median_price": 2910.87,
+      "count": 871
+    },
+    {
+      "departure_month_num": 4,
+      "departure_month": "April",
+      "mean_price": 3568.45,
+      "median_price": 3082.25,
+      "count": 791
+    },
+    {
+      "departure_month_num": 5,
+      "departure_month": "May",
+      "mean_price": 3761.93,
+      "median_price": 3236.32,
+      "count": 810
+    },
+    {
+      "departure_month_num": 6,
+      "departure_month": "June",
+      "mean_price": 4311.78,
+      "median_price": 3796.72,
+      "count": 752
+    },
+    {
+      "departure_month_num": 7,
+      "departure_month": "July",
+      "mean_price": 4786.35,
+      "median_price": 4424.38,
+      "count": 830
+    },
+    {
+      "departure_month_num": 8,
+      "departure_month": "August",
+      "mean_price": 4837.67,
+      "median_price": 4514.53,
+      "count": 750
+    },
+    {
+      "departure_month_num": 9,
+      "departure_month": "September",
+      "mean_price": 4158.12,
+      "median_price": 3656.6,
+      "count": 788
+    },
+    {
+      "departure_month_num": 10,
+      "departure_month": "October",
+      "mean_price": 3705.17,
+      "median_price": 3242.72,
+      "count": 828
+    },
+    {
+      "departure_month_num": 11,
+      "departure_month": "November",
+      "mean_price": 2998.55,
+      "median_price": 2595.63,
+      "count": 810
+    },
+    {
+      "departure_month_num": 12,
+      "departure_month": "December",
+      "mean_price": 3990.77,
+      "median_price": 3445.08,
+      "count": 856
+    }
+  ],
+  "seasonal_trends": [
+    {
+      "departure_season": "Autumn",
+      "mean_price": 3616.37,
+      "count": 2426
+    },
+    {
+      "departure_season": "Spring",
+      "mean_price": 3559.45,
+      "count": 2472
+    },
+    {
+      "departure_season": "Summer",
+      "mean_price": 4649.82,
+      "count": 2332
+    },
+    {
+      "departure_season": "Winter",
+      "mean_price": 3878.3,
+      "count": 2380
+    }
+  ],
+  "route_comparison": [
+    {
+      "route": "PEK -> LGW",
+      "mean_price": 3094.27,
+      "median_price": 2969.29,
+      "std_price": 962.69,
+      "count": 535,
+      "mean_duration": 19.93,
+      "pct_direct": 0.0
+    },
+    {
+      "route": "LHR -> SZX",
+      "mean_price": 3099.1,
+      "median_price": 2968.93,
+      "std_price": 862.71,
+      "count": 495,
+      "mean_duration": 20.0,
+      "pct_direct": 0.0
+    },
+    {
+      "route": "MAN -> PEK",
+      "mean_price": 3910.37,
+      "median_price": 3566.5,
+      "std_price": 1561.32,
+      "count": 880,
+      "mean_duration": 17.0,
+      "pct_direct": 34.43
+    },
+    {
+      "route": "LHR -> CAN",
+      "mean_price": 3926.81,
+      "median_price": 3540.68,
+      "std_price": 1606.55,
+      "count": 832,
+      "mean_duration": 17.13,
+      "pct_direct": 33.65
+    },
+    {
+      "route": "PVG -> LHR",
+      "mean_price": 3932.06,
+      "median_price": 3634.19,
+      "std_price": 1570.12,
+      "count": 799,
+      "mean_duration": 17.13,
+      "pct_direct": 33.42
+    },
+    {
+      "route": "LHR -> PEK",
+      "mean_price": 3936.82,
+      "median_price": 3578.29,
+      "std_price": 1585.81,
+      "count": 868,
+      "mean_duration": 17.0,
+      "pct_direct": 33.76
+    },
+    {
+      "route": "LGW -> PVG",
+      "mean_price": 3949.4,
+      "median_price": 3498.79,
+      "std_price": 1647.85,
+      "count": 863,
+      "mean_duration": 16.93,
+      "pct_direct": 35.81
+    },
+    {
+      "route": "CAN -> LHR",
+      "mean_price": 3974.77,
+      "median_price": 3599.87,
+      "std_price": 1637.3,
+      "count": 799,
+      "mean_duration": 17.14,
+      "pct_direct": 33.29
+    },
+    {
+      "route": "LHR -> PVG",
+      "mean_price": 3979.35,
+      "median_price": 3640.84,
+      "std_price": 1610.34,
+      "count": 857,
+      "mean_duration": 16.92,
+      "pct_direct": 36.29
+    },
+    {
+      "route": "PVG -> LGW",
+      "mean_price": 3991.76,
+      "median_price": 3601.56,
+      "std_price": 1624.37,
+      "count": 767,
+      "mean_duration": 17.14,
+      "pct_direct": 32.46
+    },
+    {
+      "route": "PEK -> LHR",
+      "mean_price": 3995.31,
+      "median_price": 3623.28,
+      "std_price": 1671.1,
+      "count": 810,
+      "mean_duration": 17.14,
+      "pct_direct": 33.95
+    },
+    {
+      "route": "SZX -> LHR",
+      "mean_price": 4024.36,
+      "median_price": 3661.65,
+      "std_price": 1623.44,
+      "count": 809,
+      "mean_duration": 17.13,
+      "pct_direct": 33.5
+    },
+    {
+      "route": "PKX -> LHR",
+      "mean_price": 5545.06,
+      "median_price": 5611.17,
+      "std_price": 1440.71,
+      "count": 296,
+      "mean_duration": 11.48,
+      "pct_direct": 100.0
+    }
+  ],
+  "day_of_week": [
+    {
+      "departure_day_of_week": "Monday",
+      "mean_price": 3924.3,
+      "median_price": 3535.2,
+      "count": 1372
+    },
+    {
+      "departure_day_of_week": "Tuesday",
+      "mean_price": 3623.74,
+      "median_price": 3198.16,
+      "count": 1476
+    },
+    {
+      "departure_day_of_week": "Wednesday",
+      "mean_price": 3404.22,
+      "median_price": 3061.84,
+      "count": 1390
+    },
+    {
+      "departure_day_of_week": "Thursday",
+      "mean_price": 3964.58,
+      "median_price": 3568.08,
+      "count": 1382
+    },
+    {
+      "departure_day_of_week": "Friday",
+      "mean_price": 4185.37,
+      "median_price": 3805.04,
+      "count": 1332
+    },
+    {
+      "departure_day_of_week": "Saturday",
+      "mean_price": 4187.76,
+      "median_price": 3834.62,
+      "count": 1344
+    },
+    {
+      "departure_day_of_week": "Sunday",
+      "mean_price": 4184.97,
+      "median_price": 3841.16,
+      "count": 1314
+    }
+  ]
+}
